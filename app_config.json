@@ -1,1 +1,7 @@
-
+{
+  "noticeText": "✅ 云端连接成功！小柒游戏库已上线",
+  "splashImageUrl": "https://via.placeholder.com/800x1600?text=Xiaoji+Game+Store",
+  "headerColor": "bg-sky-500",
+  "emergency_link": "",
+  "is_emergency": false
+}
